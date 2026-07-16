@@ -1,0 +1,428 @@
+<!-- form di ricerca -->
+
+<form id="search-form" onsubmit="searchClient(event)">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-2 align-items-end">
+
+        <!-- Input Ragione Sociale -->
+        <div class="col">
+            <label class="form-label">Ragione Sociale</label>
+            <input type="text" class="form-control" id="ragione_sociale" name="ragione_sociale">
+        </div>
+
+        <!-- Input P. IVA -->
+        <div class="col">
+            <label class="form-label">P. IVA</label>
+            <input type="text" class="form-control" id="p_iva" name="p_iva">
+        </div>
+
+        <!-- Gruppo pulsanti (piccoli e vicini) -->
+        <div class="col-auto d-flex align-items-end">
+            <div class="btn-group-compact">
+
+                <button type="button" class="btn btn-secondary icon-btn" data-bs-toggle="tooltip" title="Reset"
+                    onclick="resetForm()">
+                    <i class="fas fa-times"></i>
+                </button>
+
+                <button type="submit" class="btn btn-primary icon-btn" data-bs-toggle="tooltip" title="Cerca">
+                    <i class="fas fa-magnifying-glass"></i>
+                    <span id="spinner" class="spinner-border spinner-border-sm ms-1 d-none"></span>
+                </button>
+
+                <button type="button" class="btn btn-success icon-btn" data-bs-toggle="tooltip" title="Esporta in Excel"
+                    onclick="exportToExcel()">
+                    <i class="fas fa-file-excel"></i>
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+</form>
+
+
+<!-- Pulsante di Aggiunta Nuovo Cliente -->
+<div class="text-start mt-2">
+    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Nuovo cliente"
+        onclick="openCreateModal()">
+        <i class="fas fa-plus"></i>
+    </button>
+    <span id="spinner-Esporta" class="spinner-border spinner-border-sm ms-2 d-none"></span>
+</div>
+
+<!-- tabella dati -->
+<div class="container-fluid mt-4">
+
+    <!-- FILTRI PER COLONNA -->
+    <div class="row mb-3">
+        <div class="col">
+            <input type="text" id="filtro-ragione-sociale" class="form-control" placeholder="Filtra Ragione sociale..."
+                onkeyup="filtraTabella()">
+        </div>
+        <div class="col">
+            <input type="text" id="filtro-stato" class="form-control" placeholder="Filtra Stato..."
+                onkeyup="filtraTabella()">
+        </div>
+        <div class="col">
+            <input type="text" id="filtro-contratto" class="form-control" placeholder="Filtra Contratto..."
+                onkeyup="filtraTabella()">
+        </div>
+        <div class="col">
+            <input type="text" id="filtro-tipologia" class="form-control" placeholder="Filtra Tipologia..."
+                onkeyup="filtraTabella()">
+        </div>
+        <div class="col">
+            <input type="text" id="filtro-citta" class="form-control" placeholder="Filtra Città..."
+                onkeyup="filtraTabella()">
+        </div>
+        <div class="col-auto">
+            <button class="btn btn-secondary" data-bs-toggle="tooltip" title="Reset" onclick="resetFiltri()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>  
+
+    <!-- TABELLA -->
+    <table class="table table-striped table-hover">
+        <thead id="table-head" class="table-dark">
+            <tr>
+                <th>Ragione Sociale</th>
+                <th>Stato</th>
+                <th>Contratto</th>
+                <th>Tipologia</th>
+                <th>P.IVA</th>
+                <th>Citta</th>
+                <th style="display:none;">Indirizzo</th>
+                <th style="display:none;">Telefono</th>
+                <th style="display:none;">Contatto</th>
+                <th style="display:none;">Mail</th>
+                <th>Data</th>
+                <th class="text-end">Azioni</th>
+            </tr>
+        </thead>
+        <tbody id="tabella-body">
+            <!-- Righe generate da JS -->
+        </tbody>
+    </table>
+
+</div>
+
+<!-- Modal di creazione nuovo cliente -->
+
+<div class="modal fade" id="createModal" tabindex="-1" aria-labelledby="createModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+
+            <form id="createForm" onsubmit="createRow(event)">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="createModalLabel">Modifica riga</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row">
+
+                        <div class="col-3 mb-3">
+                            <label for="create-ragione-sociale" class="form-label">Ragione Sociale</label>
+                            <input type="text" class="form-control" id="create-ragione-sociale"
+                                name="create_ragione_sociale" required>
+                        </div>
+
+                        <div class="col-3 mb-3" id="div-create-stato">
+                            <label for="create-stato" class="form-label">Stato</label>
+                            <select class="form-select" id="create-stato" name="create_stato">
+                                <option value="" selected hidden>Select Stato</option>
+                                <option value="Nessuno">Nessuno</option>
+                                <option value="Attivo">Attivo</option>
+                                <option value="Non attivo">Non attivo</option>
+                                <option value="Riattivato">Riattivato</option>
+                                <option value="Nuovo">Nuovo</option>
+                                <option value="Prospect">Prospect</option>
+                                <option value="Ok">Ok</option>
+                                <option value="Ko">Ko</option>
+                                <option value="Rimandato">Rimandato</option>
+                                <option value="Sb">Sb</option>
+                            </select>
+                        </div>
+
+                        <div class="col-3 mb-3" id="div-create-contratto">
+                            <label for="create-contratto" class="form-label">Contratto</label>
+                            <select class="form-select" id="create-contratto" name="create_contratto">
+                                <option value="" selected hidden>Select Contratto</option>
+                                <option value="Nessuno">Nessuno</option>
+                                <option value="Micro">Micro</option>
+                                <option value="Privato">Privato</option>
+                                <option value="Corporate">Corporate</option>
+                                <option value="MT">MT</option>
+                            </select>
+                        </div>
+
+                        <div class="col-3 mb-3" id="div-create-tipologia">
+                            <label for="create-tipologia" class="form-label">Tipologia</label>
+                            <select class="form-select" id="create-tipologia" name="create_tipologia">
+                                <option value="" selected hidden>Select Tipo Tipologia</option>
+                                <option value="Nessuno">Nessuno</option>
+                                <option value="Luce">Luce</option>
+                                <option value="Gas">Gas</option>
+                                <option value="Fotovoltaico">Fotovoltaico</option>
+                                <option value="Fibra">Fibra</option>
+                                <option value="Colonnine">Colonnine</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-3 mb-3">
+                            <label for="create-p-iva" class="form-label">P.IVA</label>
+                            <input type="text" class="form-control" id="create-p-iva" name="create_p_iva">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="create-citta" class="form-label">Citta</label>
+                            <input type="text" class="form-control" id="create-citta" name="create_citta">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="create-data" class="form-label">Data</label>
+                            <input type="date" class="form-control" id="create-data" name="create_data">
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-3 mb-3">
+                            <label for="create-indirizzo" class="form-label">Indirizzo</label>
+                            <input type="text" class="form-control" id="create-indirizzo" name="create_indirizzo">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="create-telefono" class="form-label">Telefono</label>
+                            <input type="text" class="form-control" id="create-telefono" name="create_telefono">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="create-contatto" class="form-label">Contatto</label>
+                            <input type="text" class="form-control" id="create-contatto" name="create_contatto">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="create-mail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="create-mail" name="create_mail">
+                        </div>
+
+                    </div>
+
+                    <!-- campi nascosti presenti nel DB ma non visualizzati -->
+                    <div class="row" style="display:none;">
+                        <div class="col-3 mb-3">
+                            <label for="create-clienti-Id" class="form-label">ID Clienti</label>
+                            <input type="text" class="form-control" id="create-clienti-Id" name="create_clienti_Id">
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Salva modifiche</button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+
+<!-- Modal di update nuovo cliente -->
+<div class="modal fade" id="updateModal" tabindex="-1" aria-labelledby="updateModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+
+            <form id="updateForm" onsubmit="updateRow(event)">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="updateModalLabel">Modifica riga</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row">
+
+                        <div class="col-3 mb-3">
+                            <label for="update-ragione-sociale" class="form-label">Ragione Sociale</label>
+                            <input type="text" class="form-control" id="update-ragione-sociale"
+                                name="update_ragione_sociale" required>
+                        </div>
+
+                        <div class="col-3 mb-3" id="div-update-stato">
+                            <label for="update-stato" class="form-label">Stato</label>
+                            <select class="form-select" id="update-stato" name="update_stato">
+                                <option value="" selected hidden>Select Stato</option>
+                                <option value="Nessuno">Nessuno</option>
+                                <option value="Attivo">Attivo</option>
+                                <option value="Non attivo">Non attivo</option>
+                                <option value="Riattivato">Riattivato</option>
+                                <option value="Nuovo">Nuovo</option>
+                                <option value="Prospect">Prospect</option>
+                                <option value="Ok">Ok</option>
+                                <option value="Ko">Ko</option>
+                                <option value="Rimandato">Rimandato</option>
+                                <option value="Sb">Sb</option>
+                            </select>
+                        </div>
+
+                        <div class="col-3 mb-3" id="div-update-contratto">
+                            <label for="update-contratto" class="form-label">Contratto</label>
+                            <select class="form-select" id="update-contratto" name="update_contratto">
+                                <option value="" selected hidden>Select Contratto</option>
+                                <option value="Nessuno">Nessuno</option>
+                                <option value="Micro">Micro</option>
+                                <option value="Privato">Privato</option>
+                                <option value="Corporate">Corporate</option>
+                                <option value="MT">MT</option>
+                            </select>
+                        </div>
+
+                        <div class="col-3 mb-3" id="div-update-tipologia">
+                            <label for="update-tipologia" class="form-label">Tipologia</label>
+                            <select class="form-select" id="update-tipologia" name="update_tipologia">
+                                <option value="" selected hidden>Select Tipo Tipologia</option>
+                                <option value="Nessuno">Nessuno</option>
+                                <option value="Luce">Luce</option>
+                                <option value="Gas">Gas</option>
+                                <option value="Fotovoltaico">Fotovoltaico</option>
+                                <option value="Fibra">Fibra</option>
+                                <option value="Colonnine">Colonnine</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-3 mb-3">
+                            <label for="update-p-iva" class="form-label">P.IVA</label>
+                            <input type="text" class="form-control" id="update-p-iva" name="update_p_iva">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="update-citta" class="form-label">Citta</label>
+                            <input type="text" class="form-control" id="update-citta" name="update_citta">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="update-data" class="form-label">Data</label>
+                            <input type="date" class="form-control" id="update-data" name="update_data">
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-3 mb-3">
+                            <label for="update-indirizzo" class="form-label">Indirizzo</label>
+                            <input type="text" class="form-control" id="update-indirizzo" name="update_indirizzo">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="update-telefono" class="form-label">Telefono</label>
+                            <input type="text" class="form-control" id="update-telefono" name="update_telefono">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="update-contatto" class="form-label">Contatto</label>
+                            <input type="text" class="form-control" id="update-contatto" name="update_contatto">
+                        </div>
+
+                        <div class="col-3 mb-3">
+                            <label for="update-mail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="update-mail" name="update_mail">
+                        </div>
+
+                    </div>
+
+                    <!-- campi nascosti presenti nel DB ma non visualizzati -->
+                    <div class="row" style="display:none;">
+                        <div class="col-3 mb-3">
+                            <label for="update-clienti-Id" class="form-label">ID Clienti</label>
+                            <input type="text" class="form-control" id="update-clienti-Id" name="update_clienti_Id">
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Salva modifiche</button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+
+
+
+<div class="modal fade" id="createEventoModal" tabindex="-1" aria-labelledby="createEventoModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="createEventoForm" onsubmit="createEvento(event)">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="createEventoModalLabel">Aggiungi Evento</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="create-evento-clienti-id" name="Clienti_Id">
+
+                    <div class="mb-3">
+                        <label for="create-evento-note" class="form-label">Note</label>
+                        <textarea class="form-control" id="create-evento-note" name="Note" rows="3"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="create-evento-data" class="form-label">Data</label>
+                        <input type="date" class="form-control" id="create-evento-data" name="Data">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Salva Evento</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="updateEventoModal" tabindex="-1" aria-labelledby="updateEventoModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="updateEventoForm" onsubmit="updateEvento(event)">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="updateEventoModalLabel">Modifica Evento</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="update-evento-id" name="Eventi_Id">
+                    <input type="hidden" id="update-evento-clienti-id" name="Clienti_Id">
+                    <div class="mb-3">
+                        <label for="update-evento-note" class="form-label">Note</label>
+                        <textarea class="form-control" id="update-evento-note" name="Note" rows="3"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="update-evento-data" class="form-label">Data</label>
+                        <input type="date" class="form-control" id="update-evento-data" name="Data">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Salva Modifiche</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

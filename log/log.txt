@@ -1,0 +1,534 @@
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query INSERT: 
+    INSERT INTO TBL_CLIENTI (
+        Nome,
+        Ragione_Sociale,
+        P_Iva,
+       Contratto,
+        Stato,
+         Data
+    ) VALUES (
+        :nome,
+        :ragione_sociale,
+        :p_iva,
+          :contratto,
+          :stato,
+        :data
+      
+    )
+
+ERRORE: SQLSTATE[HY000]: General error: 1 table TBL_CLIENTI has no column named Nome
+Connessione a SQLite
+Query INSERT: 
+    INSERT INTO TBL_CLIENTI (
+        Nome,
+        Ragione_Sociale,
+        P_Iva,
+       Contratto,
+        Stato,
+         Data
+    ) VALUES (
+        :nome,
+        :ragione_sociale,
+        :p_iva,
+          :contratto,
+          :stato,
+        :data
+      
+    )
+
+ERRORE: SQLSTATE[HY000]: General error: 1 table TBL_CLIENTI has no column named Nome
+Connessione a SQLite
+Query INSERT: 
+    INSERT INTO TBL_CLIENTI (
+        Ragione_Sociale,
+        P_Iva,
+       Contratto,
+        Stato,
+         Data
+    ) VALUES (
+        :nome,
+        :ragione_sociale,
+        :p_iva,
+          :contratto,
+          :stato,
+        :data
+      
+    )
+
+ERRORE: SQLSTATE[HY000]: General error: 1 6 values for 5 columns
+Connessione a SQLite
+Query INSERT: 
+    INSERT INTO TBL_CLIENTI (
+        Ragione_Sociale,
+        P_Iva,
+       Contratto,
+        Stato,
+         Data
+    ) VALUES (
+       
+        :ragione_sociale,
+        :p_iva,
+          :contratto,
+          :stato,
+        :data
+      
+    )
+
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query INSERT: 
+    INSERT INTO TBL_CLIENTI (
+        Ragione_Sociale,
+        Stato,
+        Contratto,
+        Tipologia,
+        P_Iva,
+        Citta,
+        Indirizzo,
+        Telefono,
+        Contatto,
+        Mail,
+        Data
+ 
+    ) VALUES (
+       
+        :Ragione_Sociale,
+        :Stato,
+        :Contratto,
+        :Tipologia,
+        :P_Iva,
+        :Citta,
+        :Indirizzo,
+        :Telefono,
+        :Contatto,
+        :Mail,
+        :Data
+
+    )
+
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 675
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 675
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query DELETE: DELETE FROM TBL_CLIENTI WHERE Clienti_Id = :id | ID=675
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+SQL SQLite: 
+    UPDATE TBL_CLIENTI SET
+        Ragione_Sociale = :Ragione_Sociale,
+        Stato = :Stato,
+        Contratto = :Contratto,
+        Tipologia = :Tipologia,
+        P_Iva = :P_Iva,
+        Citta = :Citta,
+        Indirizzo = :Indirizzo,
+        Telefono = :Telefono,
+        Contatto = :Contatto,
+        Mail = :Mail,
+        Data = :Data
+    WHERE Clienti_Id = :Clienti_Id
+
+PARAMS: {"Clienti_Id":"673","Ragione_Sociale":"ZAMPA ANDREA","Stato":"","Contratto":"","Tipologia":"","P_Iva":"","Citta":"CESENA","Indirizzo":"","Telefono":"","Contatto":"","Mail":"","Data":"2025-10-14"}
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI WHERE P_Iva = :p_iva ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query DELETE: DELETE FROM TBL_CLIENTI WHERE Clienti_Id = :id | ID=674
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI WHERE Ragione_Sociale = :ragione_sociale ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 673
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 673
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 671
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 673
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 673
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 665
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 665
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 663
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 663
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 655
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 655
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 608
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 608
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: fede
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: fede
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: pippo
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: fede
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: fede
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: fede
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale
+        FROM TBL_CLIENTI
+        GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: fede
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Query eseguita: SELECT * FROM TBL_UTENTI WHERE Username = :username | Parametro: admin
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Clienti_Id: 662
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_EVENTI_CLIENTI WHERE Clienti_Id = :Clienti_Id ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite
+Query SELECT eseguita: SELECT Stato, COUNT(*) AS totale FROM TBL_CLIENTI GROUP BY Stato
+Connessione a SQLite
+Query SELECT eseguita: SELECT * FROM TBL_CLIENTI ORDER BY Data DESC
+Connessione a SQLite

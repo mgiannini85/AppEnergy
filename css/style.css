@@ -1,0 +1,283 @@
+/* Reset base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+}
+
+/* Main container */
+main {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #343a40;
+}
+
+.navbar .navbar-brand {
+  color: white;
+  font-weight: bold;
+}
+
+.navbar .btn-outline-light {
+  color: white;
+}
+
+/* Sidebar moderna */
+.accordion-button {
+  background-color: #343a40;
+  color: white;
+  font-size: 12px;
+  padding: 10px 15px;
+  border-radius: 0;
+  transition: background-color 0.2s;
+}
+
+.accordion-button:hover {
+  background-color: #495057;
+  color: #fff;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #495057;
+  color: #fff;
+}
+
+.list-group-item {
+  border: none;
+  font-size: 12px;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.list-group-item:hover {
+  background-color: #e9ecef;
+  color: #343a40;
+}
+
+.list-group-item i {
+  width: 18px;
+  text-align: center;
+}
+
+.bg-dark {
+  background-color: #343a40 !important;
+}
+
+.text-dark {
+  color: #343a40 !important;
+}
+
+/* Sidebar stretta solo per schermi grandi */
+@media screen and (min-width: 1200px) { /* lg e superiori */
+  .col-lg-2,
+  .col-xl-2 {
+    max-width: 160px; /* larghezza fissa più stretta */
+    min-width: 160px;
+  }
+}
+
+/* Tabelle */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table td,
+table th {
+  word-break: break-word;
+  text-align: center;
+  overflow: hidden;
+  max-width: 200px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+th {
+  background-color: #343a40;
+  color: white;
+}
+
+.table-responsive {
+  max-height: 800px;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.table-responsive table {
+  min-width: max-content;
+}
+
+/* Sticky header per tabella */
+#table-head tr:nth-child(1) th {
+  position: sticky;
+  top: 0;
+  background-color: #343a40;
+  color: white;
+  z-index: 3;
+}
+
+#table-head tr:nth-child(2) th {
+  position: sticky;
+  top: 42px; /* Altezza approssimativa della prima riga */
+  background-color: #495057;
+  z-index: 2;
+}
+
+/* Tabella compatta su schermi <= 1366px */
+@media screen and (max-width: 1366px) {
+  .table-responsive {
+    max-height: calc(100vh - 220px); /* Altezza dinamica */
+    overflow-y: auto;
+    margin-top: 10px;
+  }
+
+  table td,
+  table th {
+    word-break: break-word;
+    white-space: normal;
+    font-size: 12px; /* Font ridotto per schermi piccoli */
+    padding: 6px 8px; /* Celle più compatte */
+  }
+}
+
+/* Layout contenitori per parametri */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+.parametro-container {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.parametro-container textarea.form-control {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Pulsante elimina piccolo accanto all'input */
+.input-group > button {
+  width: 40px;
+  padding: 0 6px;
+  background-color: #e74a3b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.input-group > button:hover {
+  background-color: #c0392b;
+}
+
+/* Cursore per il drag and drop nell'accordion */
+.accordion-button {
+  cursor: grab;
+}
+
+.accordion-button.dragging {
+  opacity: 0.6;
+}
+
+/* Footer */
+footer {
+  background-color: #343a40;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+footer #data-ora {
+  font-size: 12px;
+}
+
+/* Mobile responsive - Footer text */
+@media screen and (max-width: 768px) {
+  footer .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  footer .col-12 {
+    margin-bottom: 10px;
+  }
+}
+
+/*Icone*/
+
+.icon-btn {
+  padding: 4px 6px !important;
+  line-height: 1;
+}
+.icon-btn i {
+  font-size: 14px;
+}
+.btn-group-compact > button {
+  margin-right: 4px;
+}
+
+body,
+label,
+input,
+button,
+select,
+textarea,
+table,
+th,
+td,
+.form-label {
+  font-size: 12px !important;
+}
+
+
+/*report*/
+
+.stat-card {
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    text-align: center;
+}
+
+.stat-label {
+    font-size: 18px;
+    opacity: .9;
+}
+
+.bg-ok { background-color: #28a745; }        /* verde */
+.bg-ko { background-color: #dc3545; }        /* rosso */
+.bg-rimandato { background-color: #ffc107; } /* giallo */
+.bg-attivo { background-color: #0d6efd; }    /* blu */

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AppEnergy</title>
+</head>
+
+<body>
+
+<p id="status">Controllo accesso...</p>
+
+
+<script type="module">
+
+import { auth } from "./js/firebase-config.js";
+
+import { 
+    onAuthStateChanged 
+} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+
+
+const status = document.getElementById("status");
+
+
+onAuthStateChanged(auth, (user) => {
+
+
+    if (user) {
+
+        console.log("Utente trovato:", user.email);
+
+        status.innerHTML = "Accesso effettuato...";
+
+        window.location.replace("home.html");
+
+
+    } else {
+
+
+        console.log("Nessun utente autenticato");
+
+        status.innerHTML = "Accesso richiesto...";
+
+        window.location.replace("login.html");
+
+
+    }
+
+
+}, (error)=>{
+
+
+    console.error("Errore Firebase Auth:", error);
+
+    status.innerHTML = "Errore controllo accesso";
+
+
+});
+
+</script>
+
+
+</body>
+</html>
